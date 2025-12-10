@@ -1,13 +1,97 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <title>Game Tembak-Tembakan 2D</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stasiun Musik Futura</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Game Tembak-Tembakan 2D</h1>
-  <canvas id="gameCanvas" width="400" height="600"></canvas>
-  <script src="script.js"></script>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Stasiun Futura</h1>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#ambient">Ambient</a></li>
+                    <li><a href="#electro">Electro</a></li>
+                    <li><a href="#synthwave">Synthwave</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section id="player-section" class="container">
+            <h2>Pemutar Musik</h2>
+            <div class="music-player">
+                <p>Pilih sebuah lagu dari daftar putar di bawah untuk memulai.</p>
+            </div>
+        </section>
+
+        <section id="playlist-section" class="container">
+            <h2>Daftar Putar</h2>
+
+            <article id="ambient" class="genre-section">
+                <h3 class="genre-title">Ambient</h3>
+                <div class="song-list">
+                    <div class="song-item"><span class="song-title">1. Melodi Kosmik</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">2. Partikel Tenang</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">3. Gema Nebula</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">4. Cahaya Aurora</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">5. Hujan Meteor</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">6. Angin Surya</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">7. Detak Pulsar</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">8. Suara Hampa</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">9. Frekuensi Alfa</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">10. Resonansi Bintang</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                </div>
+            </article>
+
+            <article id="electro" class="genre-section">
+                <h3 class="genre-title">Electro</h3>
+                <div class="song-list">
+                    <div class="song-item"><span class="song-title">1. Irama Digital</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">2. Frekuensi Kota</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">3. Sirkuit Terpadu</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">4. Tegangan Tinggi</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">5. Gelombang Listrik</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">6. Dansa Robot</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">7. Kode Biner</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">8. Sinyal Misterius</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">9. Jaringan Neon</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">10. Impuls Sintetis</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                </div>
+            </article>
+
+            <article id="synthwave" class="genre-section">
+                <h3 class="genre-title">Synthwave</h3>
+                <div class="song-list">
+                    <div class="song-item"><span class="song-title">1. Neon Malam</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">2. Lanskap Retro</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">3. Jalan Tol Digital</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">4. Pengejar Senja</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">5. Memori Holografik</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">6. Kecepatan Cahaya</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">7. Gairah Arkade</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">8. Gurun Krom</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">9. Vektor Kemenangan</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                    <div class="song-item"><span class="song-title">10. Malam di Miami</span><audio controls src="audio/placeholder.mp3"></audio></div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Stasiun Futura. Dibuat tanpa JavaScript.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
